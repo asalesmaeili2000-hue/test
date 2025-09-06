@@ -1,0 +1,71 @@
+@use "components/tables";
+
+@keyframes bodyanimation {
+    0% {
+        background-color: navy;
+    }
+    10% {
+        background-color: aqua;
+    }
+    20% {
+        background-color: pink;
+    }
+    70% {
+        background-color: palevioletred;
+    }
+    100% {
+        background-color: purple;
+    }
+}
+@keyframes vorojak {
+    from {
+        top:0;
+        left: 0;
+    }
+    to{
+        top: 0;
+        left: 1000px;
+        // right: 0px;
+    }
+}
+html {
+    animation-name: bodyanimation;
+    animation-duration: 7s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in;
+}
+#vorojak {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    background-color: brown;
+    position: fixed;
+    animation: vorojak 7s alternate infinite ease-in;
+}
+@mixin default-shadow ($color : rgba(0,0,0,0.4),$background-color : red) {
+
+    &::before {
+        content: '' ;
+        background-color: $background-color;
+        padding: 20px 20px;
+        box-shadow: 0 0 5px $color;
+    }
+}
+.button {
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    @include default-shadow(purple,green);
+}
+.text-box {
+    width: 400px;
+    height: 100px;
+    @include default-shadow(rgba(255,0,0,0.4));
+}
+.article {
+    width: 300px;
+    min-height: 300px;
+    border:2px solid gray;
+    @include default-shadow();
+}
