@@ -1,0 +1,36 @@
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    margin:0;
+}
+#first {
+    color: green;
+    background-color: green;
+}
+#second {
+    color: white;
+    background-color: white;
+}
+#third {
+    color: red;
+    background-color: red;
+}
+p {
+    color: black;
+}
+#title {
+    margin:30px 5px;
+    font-size:24px;
+    text-align: center;
+    align-items: center;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.1);
+}
+#paragraph {
+    background-color: bisque;
+    font-size:18px;
+    text-align: center;
+    margin: 5px auto;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.1);
+}
