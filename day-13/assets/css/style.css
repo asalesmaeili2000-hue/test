@@ -1,0 +1,79 @@
+.container {
+    margin: auto;
+    width: 80%;
+    padding: 10px;
+    background-color: bisque;
+    border: 300px bisque;
+    display: flex;
+}
+.container .header {
+    margin: auto;
+    width: 92%;
+    text-align: right;
+    padding: 10px;
+    background-color: white;
+    border: 3px white;
+}
+.main {
+    margin: auto;
+    width: 80%;
+    padding: 10px;
+    background-color: bisque;
+    border: 300px bisque;
+}
+.banner {
+    margin: auto;
+    width: 80%;
+    padding: 10px;
+    background-color: bisque;
+    border: 300px bisque;
+
+}
+
+.banner img {
+    width: 100%;
+    height: 100px;
+}
+
+.container .content {
+    width: 30%;
+    text-align: center;
+    display: inline-block;
+    margin: auto;
+    float: right;
+    padding: 10px;
+}
+.box .content{
+    width: 30%;
+    float: right;
+
+}
+.box .content .text{
+    margin: 10px;
+    border: 3px solid gray;
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+
+
+}
+.box .main .post{
+    margin: auto;
+    padding: 10px;
+    background-color: bisque;
+    border: 300px bisque;
+    display: inline-block;
+    float: right;
+}
+.box img{
+    width: 70%;
+    height: 320px;
+}
+.box blockquote{
+    width: 70%;
+}
+.main .footer {
+    text-align: center;
+    background-color: white;
+    border: 3px white;
+}

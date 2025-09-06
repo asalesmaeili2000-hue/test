@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: ltr;
+    background-color: #f5f5dc;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px 0;
+    padding: 0 20px;
+    background-color: #fffaf0;
+    /*box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);*/
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+.container .warning{
+    display: none;
+    background-color: yellowgreen;
+    color: red;
+    text-align: center;
+    border-radius: 5px;
+
+}
+.top-menu, .bottom-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.contact-info {
+    display: flex;
+    align-items: center;
+    color: #666;
+}
+
+.contact-info i {
+    margin-left: 5px;
+}
+
+.logo img {
+    width: 200px;
+    text-decoration: none;
+    color: #333;
+}
+
+.main-nav ul, .sub-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-nav ul li a, .sub-nav ul li a {
+    color: #555;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: color 0.3s;
+}
+.main-nav ul li a {
+    text-decoration: none;
+}
+
+.main-nav ul li a:hover, .sub-nav ul li a:hover {
+    color: #a0522d;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    direction: rtl;
+}
+
+.search-box input {
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    border-radius: 20px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #a0522d;
+}
+
+.search-box i {
+    position: absolute; /*پیشنهاد هوش مصنوعی برای حفظ آیکن ذره بین توی بخش سرچ */
+    left: 15px;
+    color: #888;
+}
+
+.banner {
+    width: 100%;
+    height: 300px;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.slideshow-content img{
+    width: 100%;
+}
+.banner-content {
+    font-size: 2rem;
+    color: #999;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 3fr 1fr; /*به پیشنهاد هوش مصنوعی برای چینش دلخواهم */
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.info-boxes-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /*به پیشنهاد هوش مصنوعی برای چینش دلخواهم */
+    gap: 20px;
+}
+
+.info-box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.info-box i {
+    font-size: 2.5rem;
+    color: #a0522d;
+    margin-bottom: 10px;
+}
+
+.info-box h4 {
+    margin: 0 0 10px;
+    color: #333;
+}
+
+.info-box p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.text-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.text-section h4 {
+    margin-top: 0;
+    color: #333;
+}
+
+.text-section p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.more-section {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.more-button {
+    background-color: #a0522d;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.more-button:hover {
+    background-color: #8b4513;
+}
+/* برای واکنش‌گرا بودن، با استفاده از هوش مصنوعی،که جلسه ی 16 درس داده شد. */
+/*@media (max-width: 768px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .header {
+        align-items: flex-start;
+    }
+
+    .top-menu, .bottom-menu {
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .bottom-menu {
+        flex-direction: column-reverse;
+    }
+
+    .main-nav, .sub-nav {
+        margin-top: 10px;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .info-boxes-container {
+        grid-template-columns: 1fr;
+    }
+}*/
+@media screen and (min-width: 576px) {
+    body {
+        background-color: blue;
+    }
+}
+@media screen and (min-width:768px) {
+    body {
+        background-color: green;
+    }
+}
+@media screen and (min-width:992px) {
+    body {
+        background-color: orange;
+    }
+}
+@media screen and (min-width:1200px) {
+    body{
+        background-color: brown;
+    }
+}
+@media screen and (min-width:1400px) {
+    body{
+        background-color: purple;
+    }
+}
+@media screen and (orientation: portrait) and (max-width: 768px) {
+    .container .warning{
+        display: block;
+    }
+}

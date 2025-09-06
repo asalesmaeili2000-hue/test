@@ -1,0 +1,61 @@
+root {
+    --primery-color: #7B4019;
+    --secondry-color: #FF7D29;
+}
+* {
+    box-sizing: border-box;
+}
+html {
+    direction: rtl;
+}
+body{
+    background-color: #FF7D29;
+    margin:0px;
+    padding: 0px 30px;
+}
+.container {
+    background-color: #FF7D29;
+    min-height: 100vh;
+}
+.logo {
+    width: 70px;
+    height: 70px;
+}
+.header {
+    display: flex;
+}
+.menu {
+    height: 100px;
+    background-color: #FF7D29;
+    color: #7B4019;
+    width: 100px;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+text-decoration-style
+text-decoration-color
+text-decoration-line
+text-decoration-thikness
+text-decoration
+gap
+border-radius
+box-sizing
+button
+display
+justify
+nav
+li
+ol
+ul
+list-style-type
+hover
+
+
+column-gap
+row-gap
+flex-wrap
+flex-flow
+object-fit
+visibility
+پیغام خطا عمودی و افقی
+
