@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "sans-serif";
+  background-color: #eeefe0;
+  color: black;
+}
+
+.container {
+  padding: 20px;
+  margin: 40px auto;
+  width: 800px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.header.header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.header.header p {
+  color: grey;
+  font-size: 20px;
+}
+
+.upload {
+  background: white;
+  padding: 30px;
+  border: 1px solid #819A91;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 2px 2px 2px #819A91;
+}
+
+.dropzone {
+  margin-top: 20px;
+  display: block;
+  padding: 40px 20px;
+  border: 2px dashed #a7bbd2;
+  border-radius: 10px;
+  background: #D1D8BE;
+  color: black;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.dropzone:hover {
+  background: #7A7A73;
+  border-color: #57564F;
+}
+
+.dropzone-image {
+  height: 150px;
+  width: 150px;
+  border-radius: 20%;
+  justify-items: center;
+}
+
+#purple {
+  border: 3px solid #590059;
+  border-color: #883988;
+  background-color: #883988;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+}
+#purple:hover {
+  background: #520c9a;
+  border-color: #450883;
+}
+
+.file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12pxpx;
+}
+
+.file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  background: #f8fafc;
+}
+.file.file-info {
+  display: flex;
+  flex-direction: column;
+}
+.file.file-name {
+  font-weight: bold;
+}
+.file.file-size {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.progress {
+  width: 400px;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0 16px;
+}
+.progress.bar {
+  height: 100%;
+  background: #3b82f6;
+  width: 0;
+  transition: width 0.3s ease;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.cancel-btn {
+  background: #BCA88D;
+}
+.cancel-btn:hover {
+  background: #F08B51;
+}
+
+.open-btn {
+  background: #10b981;
+  color: white;
+}
+.open-btn:hover {
+  background: #00a504;
+}
+
+.retry-btn {
+  background: #ef4444;
+  color: white;
+}
+.retry-btn:hover {
+  background: #da2a1e;
+}
+
+.success-message {
+  background: #ecfdf5;
+  color: green;
+  border: 1px solid greenyellow;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.error-message {
+  background: #fef2f2;
+  color: red;
+  border: 1px solid #f59090;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+/*# sourceMappingURL=style.css.map */
